@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "enrichr": { "type": "http", "url": "https://enrichr.dev/mcp" }
+  }
+}
