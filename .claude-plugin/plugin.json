@@ -1,0 +1,10 @@
+{
+  "name": "enrichr",
+  "version": "1.0.0",
+  "description": "Capture how a live web page was built (DOM, CSS, design tokens, motion, WebGL, assets) with the Enrichr MCP server, then verify and rebuild it.",
+  "author": { "name": "Enrichr", "url": "https://enrichr.dev" },
+  "homepage": "https://enrichr.dev",
+  "repository": "https://github.com/chrisjeffries24/claude-enrichr-skill",
+  "license": "MIT",
+  "skills": ["./"]
+}
